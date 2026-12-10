@@ -1,4 +1,5 @@
-  // int[] arr = {1,2,4,8,9};
-  // int k = 3;
-  // System.out.println(raceTrack(arr, k));
-  // System.out.println(race(arr, k));
+  // for(int i =0; i<=5; i++){
+  //   System.out.println(temp.data+ " ");
+  //   temp = temp.next;
+
+  // }
